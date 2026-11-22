@@ -19,6 +19,8 @@ const firstNames = [
   "Dakota",
   "John",
   "Cherrie",
+  "Ben",
+  "Julie",
 ];
 
 const lastNames = [
@@ -37,6 +39,8 @@ const lastNames = [
   "Thomas",
   "Edison",
   "Monroe",
+  "Ferguson",
+  "Tompson",
 ];
 
 const idEnabled = true;
@@ -50,7 +54,7 @@ const columns = [
 ];
 const account = ["Standard", "Premium"];
 
-const entries = 10;
+const entries = 100;
 
 const directory = "output";
 if (!fs.existsSync(directory)) {
@@ -72,8 +76,8 @@ for (let i = 0; i < entries; i++) {
 
   const userId =
     accountType === account[0]
-      ? `ST-${String(i).padStart(5, "0")}`
-      : `PR-${String(i).padStart(5, "0")}`;
+      ? `ST-${String(Math.floor(Math.random() * 999) + 1).padStart(2, String(Math.floor(Math.random() * 100)))}`
+      : `PR-${String(Math.floor(Math.random() * 999) + 1).padStart(2, String(Math.floor(Math.random() * 100)))}`;
 
   const email = `${fn.toLowerCase()}.${ln.toLowerCase()}${i + 1}@example.com`;
 
