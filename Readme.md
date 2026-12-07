@@ -1,6 +1,6 @@
 # CSV generator
 
-A script that creates a csv with users for testing purposes. The csv is polulated with users in random order or cyclic and the number of entries per csv is configurable. Also it has one optional field, the ID.
+A script that creates a csv with users for testing purposes. The csv is polulated with users in random order or cyclic and the number of entries per csv is configurable.
 
 Utilises Javascript and Node.js
 
